@@ -1,0 +1,412 @@
+{
+  "name": "commandslots",
+  "displayName": "Command Slots",
+  "description": "26 terminal commands (A–Z) you configure in settings.json and bind to any shortcut you want.",
+  "version": "1.0.0",
+  "publisher": "estarlincito",
+  "main": "./dist/extension.js",
+  "icon": "assets/logo.png",
+  "homepage": "https://github.com/estarlincito/neokey#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/estarlincito/neokey"
+  },
+  "bugs": {
+    "url": "https://github.com/estarlincito/neokey/issues"
+  },
+  "author": {
+    "name": "Estarlin R",
+    "email": "dev@estarlincito.com",
+    "url": "https://estarlincito.com"
+  },
+  "license": "MIT",
+  "categories": [
+    "Keymaps",
+    "Other"
+  ],
+  "engines": {
+    "vscode": "^1.106.1"
+  },
+  "activationEvents": [],
+  "keywords": [
+    "shortcuts",
+    "keyboard",
+    "automation",
+    "keybinding",
+    "hotkey",
+    "terminal",
+    "commands",
+    "slots",
+    "actions",
+    "runner",
+    "execute"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "commandslots.runA",
+        "title": "Run slot A",
+        "category": "Command Slots"
+      },
+      {
+        "command": "commandslots.runB",
+        "title": "Run slot B",
+        "category": "Command Slots"
+      },
+      {
+        "command": "commandslots.runC",
+        "title": "Run slot C",
+        "category": "Command Slots"
+      },
+      {
+        "command": "commandslots.runD",
+        "title": "Run slot D",
+        "category": "Command Slots"
+      },
+      {
+        "command": "commandslots.runE",
+        "title": "Run slot E",
+        "category": "Command Slots"
+      },
+      {
+        "command": "commandslots.runF",
+        "title": "Run slot F",
+        "category": "Command Slots"
+      },
+      {
+        "command": "commandslots.runG",
+        "title": "Run slot G",
+        "category": "Command Slots"
+      },
+      {
+        "command": "commandslots.runH",
+        "title": "Run slot H",
+        "category": "Command Slots"
+      },
+      {
+        "command": "commandslots.runI",
+        "title": "Run slot I",
+        "category": "Command Slots"
+      },
+      {
+        "command": "commandslots.runJ",
+        "title": "Run slot J",
+        "category": "Command Slots"
+      },
+      {
+        "command": "commandslots.runK",
+        "title": "Run slot K",
+        "category": "Command Slots"
+      },
+      {
+        "command": "commandslots.runL",
+        "title": "Run slot L",
+        "category": "Command Slots"
+      },
+      {
+        "command": "commandslots.runM",
+        "title": "Run slot M",
+        "category": "Command Slots"
+      },
+      {
+        "command": "commandslots.runN",
+        "title": "Run slot N",
+        "category": "Command Slots"
+      },
+      {
+        "command": "commandslots.runO",
+        "title": "Run slot O",
+        "category": "Command Slots"
+      },
+      {
+        "command": "commandslots.runP",
+        "title": "Run slot P",
+        "category": "Command Slots"
+      },
+      {
+        "command": "commandslots.runQ",
+        "title": "Run slot Q",
+        "category": "Command Slots"
+      },
+      {
+        "command": "commandslots.runR",
+        "title": "Run slot R",
+        "category": "Command Slots"
+      },
+      {
+        "command": "commandslots.runS",
+        "title": "Run slot S",
+        "category": "Command Slots"
+      },
+      {
+        "command": "commandslots.runT",
+        "title": "Run slot T",
+        "category": "Command Slots"
+      },
+      {
+        "command": "commandslots.runU",
+        "title": "Run slot U",
+        "category": "Command Slots"
+      },
+      {
+        "command": "commandslots.runV",
+        "title": "Run slot V",
+        "category": "Command Slots"
+      },
+      {
+        "command": "commandslots.runW",
+        "title": "Run slot W",
+        "category": "Command Slots"
+      },
+      {
+        "command": "commandslots.runX",
+        "title": "Run slot X",
+        "category": "Command Slots"
+      },
+      {
+        "command": "commandslots.runY",
+        "title": "Run slot Y",
+        "category": "Command Slots"
+      },
+      {
+        "command": "commandslots.runZ",
+        "title": "Run slot Z",
+        "category": "Command Slots"
+      }
+    ],
+    "configuration": {
+      "type": "object",
+      "title": "Command Slots",
+      "properties": {
+        "commandslots.slotA": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null,
+          "markdownDescription": "Terminal command for **slot A**."
+        },
+        "commandslots.slotB": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null,
+          "markdownDescription": "Terminal command for **slot B**"
+        },
+        "commandslots.slotC": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null,
+          "markdownDescription": "Terminal command for **slot C**"
+        },
+        "commandslots.slotD": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null,
+          "markdownDescription": "Terminal command for **slot D**"
+        },
+        "commandslots.slotE": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null,
+          "markdownDescription": "Terminal command for **slot E**"
+        },
+        "commandslots.slotF": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null,
+          "markdownDescription": "Terminal command for **slot F**"
+        },
+        "commandslots.slotG": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null,
+          "markdownDescription": "Terminal command for **slot G**"
+        },
+        "commandslots.slotH": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null,
+          "markdownDescription": "Terminal command for **slot H**"
+        },
+        "commandslots.slotI": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null,
+          "markdownDescription": "Terminal command for **slot I**"
+        },
+        "commandslots.slotJ": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null,
+          "markdownDescription": "Terminal command for **slot J**"
+        },
+        "commandslots.slotK": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null,
+          "markdownDescription": "Terminal command for **slot K**"
+        },
+        "commandslots.slotL": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null,
+          "markdownDescription": "Terminal command for **slot L**"
+        },
+        "commandslots.slotM": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null,
+          "markdownDescription": "Terminal command for **slot M**"
+        },
+        "commandslots.slotN": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null,
+          "markdownDescription": "Terminal command for **slot N**"
+        },
+        "commandslots.slotO": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null,
+          "markdownDescription": "Terminal command for **slot O**"
+        },
+        "commandslots.slotP": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null,
+          "markdownDescription": "Terminal command for **slot P**"
+        },
+        "commandslots.slotQ": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null,
+          "markdownDescription": "Terminal command for **slot Q**"
+        },
+        "commandslots.slotR": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null,
+          "markdownDescription": "Terminal command for **slot R**"
+        },
+        "commandslots.slotS": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null,
+          "markdownDescription": "Terminal command for **slot S**"
+        },
+        "commandslots.slotT": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null,
+          "markdownDescription": "Terminal command for **slot T**"
+        },
+        "commandslots.slotU": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null,
+          "markdownDescription": "Terminal command for **slot U**"
+        },
+        "commandslots.slotV": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null,
+          "markdownDescription": "Terminal command for **slot V**"
+        },
+        "commandslots.slotW": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null,
+          "markdownDescription": "Terminal command for **slot W**"
+        },
+        "commandslots.slotX": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null,
+          "markdownDescription": "Terminal command for **slot X**"
+        },
+        "commandslots.slotY": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null,
+          "markdownDescription": "Terminal command for **slot Y**"
+        },
+        "commandslots.slotZ": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null,
+          "markdownDescription": "Terminal command for **slot Z**"
+        },
+        "commandslots.terminalVisibility": {
+          "type": "string",
+          "enum": [
+            "always",
+            "preserveFocus",
+            "never"
+          ],
+          "default": "preserveFocus",
+          "markdownDescription": "Controls when the integrated terminal is shown after running a slot:\n• always – always bring terminal to front\n• preserveFocus – show only if it wasn't already focused\n• never – run silently (terminal still receives output)"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "compile": "npx @vscode/vsce package",
+    "publish": "npx @vscode/vsce publish"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "@types/vscode": "^1.106.1",
+    "typescript": "^5.9.3"
+  }
+}
